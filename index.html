@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bookmark</title>
+  <link rel="icon" href="./img/bookmark-svgrepo-com.svg" />
+  <link rel="stylesheet" href="./css/all.min.css" />
+  <link rel="stylesheet" href="./css/bootstrap.min.css" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+  <div class="main-content py-5 position-relative">
+    <div class="container d-flex flex-column justify-content-center align-items-center">
+      <h1 class="position-relative">Bookmarker</h1>
+
+      <form id="bookmarkForm" class="bookmark-body w-100 p-3 py-4 mt-5 d-flex flex-column justify-content-center align-items-center gap-4">
+        <h2>
+          <i class="fa-solid fa-bookmark"></i>
+          Bookmark your favorite sites
+          <i class="fa-solid fa-bookmark"></i>
+        </h2>
+
+        <div class="site-name w-100 d-flex flex-column justify-content-center">
+          <label for="siteName" class="pb-2 fw-semibold">
+            <i class="fa-solid fa-book-bookmark pe-2"></i>
+            Site Name
+          </label>
+          <input type="text" placeholder="Bookmark Name" class="form-control" id="siteName" />
+        </div>
+
+        <div class="site-url w-100 d-flex flex-column justify-content-center">
+          <label for="siteUrl" class="pb-2 fw-semibold">
+            <i class="fa-solid fa-link pe-2"></i>Site URL
+          </label>
+          <input type="url" placeholder="Website URL" class="form-control" id="siteUrl" />
+        </div>
+
+        <p id="errorMsg" class="text-danger fw-semibold" style="display:none;"></p>
+
+        <button type="submit" class="btn btn-submit px-5">Submit</button>
+      </form>
+
+      <table id="bookmarksTable" class="table mt-4 text-center bg-light">
+        <thead class="table-dark">
+          <tr>
+            <th>Index</th>
+            <th>Website Name</th>
+            <th>Visit</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Skranji:wght@400;700&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Skranji';
+  background-color: #F7ECDE;
+}
+
+::selection {
+  color: hsl(0, 0%, 100%);
+  background-color: #FEC260;
+  opacity: 0.2;
+}
+
+button::selection {
+  color: inherit;
+  background-color: inherit;
+  opacity: inherit;
+}
+
+.main-content {
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 50px;
+  color: #000000;
+}
+
+h1::before {
+  content: '';
+  position: absolute;
+  background-color: #FEC260;
+  width: 100%;
+  height: 25px;
+  z-index: -1;
+  bottom: 6px;
+  left: 0;
+  transition: height 1s;
+  border-radius: 8px;
+}
+
+h1:hover::before {
+  height: 50px;
+}
+
+h2 {
+  font-size: 25px;
+  background-image: linear-gradient(to right, #3EA55B, #B1AC49);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+label {
+  color: #1b0c0d;
+}
+
+.form-control:focus {
+  color: #212529;
+  background-color: #fff;
+  border-color: #d99c39;
+  outline: 0;
+  box-shadow: 0 0 0 0.25rem #fec26055;
+}
+
+
+
+.form-control.is-valid:focus {
+  border-color: #7ec47e;
+  box-shadow: 0 0 0 0.25rem rgba(126, 196, 126, 0.47);
+}
+
+
+
+.btn-submit {
+  background-color: #BB4120;
+  color: #fff;
+  border: 1px solid rgba(242, 152, 119, 0.47);
+  box-shadow: 4px 4px 0 rgba(242, 152, 119, 0.47);
+  padding: 6px 32px;
+  border-radius: 50px;
+  
+}
+
+.btn-submit:hover {
+  background-color: #BB4120;
+}
+
+.table thead th {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.btn-visit {
+  background-color: rgb(126, 196, 126);
+  color: #fff;
+  border: 1px solid rgba(126, 196, 126, 0.47);
+  box-shadow: 4px 4px 0 rgba(126, 196, 126, 0.47);
+  padding: 6px 12px;
+  border-radius: 50px;
+  transition: all 1s;
+}
+
+.btn-visit:hover {
+  background-color: #46af46;
+}
+
+.btn-delete  {
+  background-color: #e75a5a;
+  color: #fff;
+  border: 1px solid rgba(231, 90, 90, 0.47);
+  box-shadow: 4px 4px 0 rgba(231, 90, 90, 0.47);
+  padding: 6px 12px;
+  border-radius: 50px;
+  transition: all 1s;
+}
+
+.btn-delete:hover {
+  background-color: #fb2c2c;
+}
+
+.bookmark-body{
+  border-top: 3px dashed rgba(231, 90, 90, 0.47);
+  border-bottom: 3px dashed rgba(231, 90, 90, 0.47);
+}
+
+.box-container{
+  background-color: rgba(231, 90, 90, 0.47);
+}
+
+.pink-bg {
+  background-color: #F2858E;
+}
+
+.circles span {
+  display: block;
+  width: 25px;
+  height: 25px;
+}
+
+.box-container p {
+  font-size: 21px;
+  color: #fff;
+}
+
+.box-container ol li {
+  font-size: 18px;
+  color: #fff;
+}
+
+.box-container ol li i {
+  color: #B6DCCE;
+}
